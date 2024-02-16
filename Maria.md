@@ -1,1 +1,1 @@
-[Maria](https://www.youtube.com/watch?v=4zwHkiqxT0w)  - Maynard Ferguson - Maria (Live at Big Band Bash)  -  [1978](https://github.com/tehspah/MaynardFergusonProject/wiki/70s)
+[Maynard Ferguson - Maria (Live at Big Band Bash)](https://www.youtube.com/watch?v=4zwHkiqxT0w)  -  [1978](https://github.com/tehspah/MaynardFergusonProject/wiki/70s)
