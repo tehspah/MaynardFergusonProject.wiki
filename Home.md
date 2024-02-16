@@ -1,6 +1,6 @@
 Welcome to the Maynard Ferguson Project wiki!
 
-Songs
+[Songs](https://github.com/tehspah/MaynardFergusonProject/wiki/Songs)
 
 Decade
 
